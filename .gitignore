@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.vite/
+.venv/
+.claude/
+visual-audit/
+visual_audit.py
+.DS_Store
+__MACOSX/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
